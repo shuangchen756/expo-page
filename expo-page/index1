@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Company - Expo 2025</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9fafc;
+      color: #333;
+      text-align: center;
+    }
+    header {
+      background: #004aad;
+      color: white;
+      padding: 30px 15px;
+    }
+    header img {
+      max-width: 120px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 10px 0;
+      font-size: 1.8rem;
+    }
+    p {
+      margin: 10px 0 20px;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 600px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 24px;
+      background: #0078ff;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #005bb5;
+    }
+    footer {
+      margin: 30px 0;
+      font-size: 0.9rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="your-logo.png" alt="Company Logo">
+    <h1>Welcome to Our Booth</h1>
+    <p>Innovative Solutions for a Better Future</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>About Us</h2>
+      <p>
+        We are a global leader in [Your Industry].  
+        Our mission is to deliver cutting-edge solutions that create value for businesses and communities worldwide.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Our Services</h2>
+      <p>
+         Product A – Short description<br>
+         Product B – Short description<br>
+         Product C – Short description
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Connect With Us</h2>
+      <p>
+        📧 Email: <a href="mailto:info@yourcompany.com">info@yourcompany.com</a><br>
+        🌐 Website: <a href="https://yourcompany.com" target="_blank">yourcompany.com</a><br>
+        📞 Phone: +971-XXX-XXXX
+      </p>
+      <a class="btn" href="https://yourcompany.com" target="_blank">Visit Our Website</a>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 Your Company. All rights reserved.
+  </footer>
+
+</body>
+</html>
